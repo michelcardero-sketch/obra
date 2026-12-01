@@ -1549,7 +1549,7 @@ const RAW_DATA = [
   },
   {
     "data": "2026-11-11",
-    "etapa": "Sobre Piso",
+    "etapa": "Pisos e Revestimentos",
     "descricao": "Porcelanatos sala e piso superior",
     "fornecedor": "Telhanorte",
     "sacado": "Valter",
@@ -1716,6 +1716,33 @@ const RAW_DATA = [
     "fornecedor": "Fabio Gesseiro",
     "sacado": "Valter",
     "valor": 7164.45,
+    "tipo": "Obra"
+  },
+  {
+    "data": "2026-11-28",
+    "etapa": "Eletrodomésticos",
+    "descricao": "Cooktop Brastemp",
+    "fornecedor": "Brastemp",
+    "sacado": "Iasmin",
+    "valor": 942.99,
+    "tipo": "Casa"
+  },
+  {
+    "data": "2026-11-30",
+    "etapa": "Contra Piso",
+    "descricao": "Via Plus Impermeabilizante",
+    "fornecedor": "Incona",
+    "sacado": "Iasmin",
+    "valor": 63.9,
+    "tipo": "Obra"
+  },
+  {
+    "data": "2026-12-01",
+    "etapa": "Serviços",
+    "descricao": "Adiantamento",
+    "fornecedor": "Reginaldo",
+    "sacado": "Valter",
+    "valor": 17000.0,
     "tipo": "Obra"
   }
 ];
