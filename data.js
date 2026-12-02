@@ -1744,5 +1744,32 @@ const RAW_DATA = [
     "sacado": "Valter",
     "valor": 17000.0,
     "tipo": "Obra"
+  },
+  {
+    "data": "2026-12-02",
+    "etapa": "Terreno",
+    "descricao": "Financiamento",
+    "fornecedor": "Caixa",
+    "sacado": "Michel",
+    "valor": 1033.76,
+    "tipo": "Casa"
+  },
+  {
+    "data": "2026-12-02",
+    "etapa": "Terreno",
+    "descricao": "Financiamento",
+    "fornecedor": "Caixa",
+    "sacado": "Iasmin",
+    "valor": 1300.0,
+    "tipo": "Casa"
+  },
+  {
+    "data": "2026-12-01",
+    "etapa": "Elétrica",
+    "descricao": "Fios e Conduites + Disjuntores",
+    "fornecedor": "Nascimento",
+    "sacado": "Iasmin",
+    "valor": 714.64,
+    "tipo": "Obra"
   }
 ];
