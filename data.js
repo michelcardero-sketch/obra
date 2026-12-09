@@ -1514,7 +1514,7 @@ const RAW_DATA = [
   {
     "data": "2026-11-05",
     "etapa": "Esquadrias",
-    "descricao": "Esquadrias parcela 1 - 25%",
+    "descricao": "Esquadrias parcela 2 - 25%",
     "fornecedor": "Fortline",
     "sacado": "Valter",
     "valor": 12500.0,
@@ -1770,6 +1770,24 @@ const RAW_DATA = [
     "fornecedor": "Nascimento",
     "sacado": "Iasmin",
     "valor": 714.64,
+    "tipo": "Obra"
+  },
+  {
+    "data": "2026-12-08",
+    "etapa": "Telhado",
+    "descricao": "Rufos - 50%",
+    "fornecedor": "RC Calhas",
+    "sacado": "Michel",
+    "valor": 3475.0,
+    "tipo": "Obra"
+  },
+  {
+    "data": "2026-12-09",
+    "etapa": "Esquadrias",
+    "descricao": "Esquadrias parcela 3 - 50%",
+    "fornecedor": "Fortline",
+    "sacado": "Valter",
+    "valor": 24250.0,
     "tipo": "Obra"
   }
 ];
