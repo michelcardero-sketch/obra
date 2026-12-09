@@ -1789,5 +1789,23 @@ const RAW_DATA = [
     "sacado": "Valter",
     "valor": 24250.0,
     "tipo": "Obra"
+  },
+  {
+    "data": "2026-12-09",
+    "etapa": "Condominio",
+    "descricao": "Condominio",
+    "fornecedor": "Condominio",
+    "sacado": "Michel",
+    "valor": 587.03,
+    "tipo": "Casa"
+  },
+  {
+    "data": "2026-12-09",
+    "etapa": "Telhado",
+    "descricao": "Peças de Andaime a mais 30 dias",
+    "fornecedor": "Loca Tudo",
+    "sacado": "Michel",
+    "valor": 1112.0,
+    "tipo": "Obra"
   }
 ];
