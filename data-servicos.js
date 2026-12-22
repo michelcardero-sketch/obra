@@ -33,7 +33,7 @@ const CONTRATO_DATA = [
     "etapa": "Sobre Piso",
     "descricao": "Piso frio na casa, na garagem, espaço gourmet e nas calçadas",
     "valor": 11000.0,
-    "progresso": 0.0
+    "progresso": 0.1
   },
   {
     "etapa": "Reboco",
@@ -63,19 +63,19 @@ const CONTRATO_DATA = [
     "etapa": "soleiras e pingadeiras",
     "descricao": "Execução de soleiras e pingadeiras",
     "valor": 1680.0,
-    "progresso": 0.0
+    "progresso": 0.9
   },
   {
     "etapa": "Elétrica",
     "descricao": "Execução de Elétrica",
     "valor": 30000.0,
-    "progresso": 0.75
+    "progresso": 0.95
   },
   {
     "etapa": "Hidráulica",
     "descricao": "Execução de Hidráulica",
     "valor": 30000.0,
-    "progresso": 0.75
+    "progresso": 0.95
   },
   {
     "etapa": "Ar Condicionado",
@@ -87,7 +87,7 @@ const CONTRATO_DATA = [
     "etapa": "Pisos e Revestimentos",
     "descricao": "Colocação de pisos e revestimentos",
     "valor": 24000.0,
-    "progresso": 0.0
+    "progresso": 0.1
   },
   {
     "etapa": "Louças e Metais",
@@ -99,7 +99,7 @@ const CONTRATO_DATA = [
     "etapa": "Escadas",
     "descricao": "Escada Principal da Casa, Garagem e entrada da Casa",
     "valor": 10000.0,
-    "progresso": 0.0
+    "progresso": 0.5
   },
   {
     "etapa": "Fossas",

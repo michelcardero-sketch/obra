@@ -1090,7 +1090,7 @@ const RAW_DATA = [
   },
   {
     "data": "2026-08-26",
-    "etapa": "Escada",
+    "etapa": "Escadas",
     "descricao": "Madeiras - Maderite e Caibro",
     "fornecedor": "Madebras",
     "sacado": "Iasmin",
@@ -1806,6 +1806,60 @@ const RAW_DATA = [
     "fornecedor": "Loca Tudo",
     "sacado": "Michel",
     "valor": 1112.0,
+    "tipo": "Obra"
+  },
+  {
+    "data": "2026-12-10",
+    "etapa": "Obra - Alvenaria",
+    "descricao": "Aluguel Caçamba",
+    "fornecedor": "Danilo Caçambas",
+    "sacado": "Michel",
+    "valor": 420.0,
+    "tipo": "Obra"
+  },
+  {
+    "data": "2026-12-10",
+    "etapa": "Esquadrias",
+    "descricao": "Fechadura Eletrônica",
+    "fornecedor": "Intelbras",
+    "sacado": "Iasmin",
+    "valor": 514.33,
+    "tipo": "Obra"
+  },
+  {
+    "data": "2026-12-14",
+    "etapa": "Telhado",
+    "descricao": "Stain + Lixas",
+    "fornecedor": "Leroy Merlin",
+    "sacado": "Michel",
+    "valor": 584.96,
+    "tipo": "Obra"
+  },
+  {
+    "data": "2026-12-16",
+    "etapa": "Escadas",
+    "descricao": "Cimento e Barras de Ferro",
+    "fornecedor": "Nascimento",
+    "sacado": "Valter",
+    "valor": 1980.0,
+    "tipo": "Obra"
+  },
+  {
+    "data": "2026-12-21",
+    "etapa": "Telhado",
+    "descricao": "Polistein",
+    "fornecedor": "Mercado Livre",
+    "sacado": "Iasmin",
+    "valor": 477.0,
+    "tipo": "Obra"
+  },
+  {
+    "data": "2026-12-21",
+    "etapa": "Telhado",
+    "descricao": "Rufos - 50%",
+    "fornecedor": "RC Calhas",
+    "sacado": "Valter",
+    "valor": 3475.0,
     "tipo": "Obra"
   }
 ];
