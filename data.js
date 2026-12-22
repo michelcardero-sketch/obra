@@ -1861,5 +1861,14 @@ const RAW_DATA = [
     "sacado": "Valter",
     "valor": 3475.0,
     "tipo": "Obra"
+  },
+  {
+    "data": "2026-12-22",
+    "etapa": "Serviços",
+    "descricao": "Adiantamento",
+    "fornecedor": "Reginaldo",
+    "sacado": "Valter",
+    "valor": 23000.0,
+    "tipo": "Obra"
   }
 ];
