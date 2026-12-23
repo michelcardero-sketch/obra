@@ -238,5 +238,12 @@ const PAGAMENTOS_DATA = [
     "descricao": "Adiantamento Reginaldo",
     "sacado": "Valter",
     "valor": 17000.0
+  },
+  {
+    "data": "2026-12-22",
+    "etapa": "Adiantamento",
+    "descricao": "Adiantamento Reginaldo",
+    "sacado": "Valter",
+    "valor": 23000.0
   }
 ];
